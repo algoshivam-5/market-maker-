@@ -1,0 +1,25 @@
+Generate a comprehensive structured equity research analysis for {company} ({symbol}) using ONLY the compact verified context below.
+
+### SUPPLIED MARKET & TECHNICAL CONTEXT
+{market_context}
+
+### SUPPLIED QUANTITATIVE HISTORICAL CONTEXT (1Y)
+{quant_context}
+
+### SUPPLIED FINANCIAL NEWS ITEMS
+{news_context}
+
+### DETECTED DATA GAPS / UNAVAILABLE FIELDS
+{missing_fields}
+
+### REQUIRED DELIVERABLES
+1. `company_overview`: Factual business summary + brief interpretive positioning note.
+2. `summary`: Overall research synthesis distinguishing observed metrics from interpretation, with no price targets or buy/sell advice.
+3. `sentiment`: One of `Positive`, `Negative`, or `Neutral`, paired with `sentiment_rationale` explaining the classification.
+4. `bullish_factors` & `bearish_factors`: Evidence-grounded drivers referencing supplied metrics or cited news.
+5. `key_risks`: Specific risks grounded in volatility, drawdown, valuation, or cited regulatory/macro headlines.
+6. `key_market_events`: Concrete events present in the supplied news or price data (or empty if none supplied).
+7. `historical_context`: Interpretation of 1Y return, drawdown, volatility, 52W positioning, SMA20/SMA50, and RSI14.
+8. `news_insights`: For each supplied news item, provide a concise summary, sentiment (`Positive`/`Negative`/`Neutral`), rationale explaining the label, exact `source`, `published_at`, and exact `url`.
+9. `data_limitations`: Explicit limitations (e.g., price status `{price_status}`, missing metrics, or limited news coverage).
+10. `disclaimer`: Explicit informational-only, non-financial-advice disclaimer.

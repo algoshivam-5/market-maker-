@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #131722;
+  --bg-panel: #1e222d;
+  --bg-elevated: #2a2e39;
+  --accent-color: #2962ff;
+}
+
+[data-theme="charcoal"] {
+  --bg-canvas: #0f1117;
+  --bg-panel: #171a21;
+  --bg-elevated: #232732;
+}
+
+[data-accent="amber"] {
+  --accent-color: #f59e0b;
+}
+
+[data-accent="cyan"] {
+  --accent-color: #06b6d4;
+}
+
+[data-accent="emerald"] {
+  --accent-color: #2962ff;
+}
+
+@layer base {
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Trebuchet MS", sans-serif;
+    background-color: var(--bg-canvas);
+    color: #d1d4dc;
+  }
+
+  .num {
+    font-variant-numeric: tabular-nums;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--bg-canvas);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #2a2e39;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #434651;
+  }
+}
